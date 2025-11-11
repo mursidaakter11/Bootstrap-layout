@@ -1,0 +1,17 @@
+.header, .hero, .body, .bar, .footer{
+    background-color: rgb(201, 200, 200);
+    margin-bottom: 10px;
+}
+.box{
+    margin: 10px auto;
+    min-height: 80px;
+    border: 1px solid rgb(255, 61, 27);
+    font-size: 30px;
+    color: white;
+}
+.red{
+    border: 1px solid rgb(11, 14, 11);
+}
+.five{
+    border: 1px solid rgb(3, 3, 128);
+}
